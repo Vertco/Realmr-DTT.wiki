@@ -1,4 +1,4 @@
-To get started using Realm Renderer, download the latest version.
+To get started using Realm Renderer, download the latest version [here](https://www.vertc.nl/downloads/RealmRenderer/0.3.1/RealmRenderer_v0.3.1.exe).
 
 # Opening/ creating map
 When you open the app you will be presented with the map selection screen.<br/>
