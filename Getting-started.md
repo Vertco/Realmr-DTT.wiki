@@ -18,7 +18,11 @@ To manipulate an image, you start by double clicking it to select it or you can 
 The image will get highlighted on the canvas and in the outliner to indicate that you have selected it.<br/>
 ![Select image](https://github.com/user-attachments/assets/b84bf978-f6d6-4f27-9138-2190b0babc82)
 
-After selecting the image, you can move it by dragging it across the canvas. Rotating can be done by holding down the shift-key and scrolling up or down.
+After selecting the image, you can move it by dragging it across the canvas.
+> [!TIP]
+> You can hold down `ctrl` to snap the image to the grid while dragging.
+
+Rotating can be done by holding down `shift` and scrolling up or down.
 From the outliner you can hide images from the players or lock them so you can't move them accidentally. The last one is especially handy for the main map image.
 
 # Using the Player's view
