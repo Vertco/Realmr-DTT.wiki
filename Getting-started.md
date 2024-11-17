@@ -1,4 +1,4 @@
-To get started using Realm Renderer, download the latest version [here](https://www.vertc.nl/downloads/RealmRenderer/0.3.2/RealmRenderer_v0.3.2.exe).
+To get started using Realm Renderer, download the latest version [here](https://www.vertc.nl/downloads/RealmRenderer/0.4/RealmRenderer_v0.4.exe).
 
 # Opening/ creating map
 When you open the app you will be presented with the map selection screen.<br/>
@@ -24,6 +24,12 @@ After selecting the image, you can move it by dragging it across the canvas.
 
 Rotating can be done by holding down `shift` and scrolling up or down.
 From the outliner you can hide images from the players or lock them so you can't move them accidentally. The last one is especially handy for the main map image.
+
+# Adding notes
+You can add notes to your level by adding them via the files dock at the bottom of the app. After that, you can select a note from the dock to add it to the canvas.
+Right-click or press escape to deselect the previously selected image.
+To read the note, you need to lock it from the outliner, after this clicking on the note will open a popup with it's contents. You can drag this popup around the canvas to place it anywhere you want.
+![Note](https://github.com/user-attachments/assets/babe3153-6f10-444d-bcf7-9b7ba556a887)
 
 # Using the Player's view
 To activate the Player's view, open the session menu in the top-left, and click on `Player's view` in the drop-down menu. After this, you will be prompted to select the display you want to use as your Player's view.<br/>
